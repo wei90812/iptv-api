@@ -291,3 +291,6 @@ Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 黄渤电影,https://live.metshop.top/huya/11352876
 笑看风云,https://live.metshop.top/huya/29465858
 农林卫视,http://stream.snrtv.com/sxbc-nl-aiHMQS.m3u8
+陕西新闻,http://stream.snrtv.com/sxbc-1-mswIO3.m3u8
+陕西都市,http://stream.snrtv.com/sxbc-2-jstA06.m3u8
+陕西体育,http://stream.snrtv.com/sxbc-7-bhqxAN.m3u8
