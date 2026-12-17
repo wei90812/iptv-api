@@ -1551,7 +1551,7 @@ LIVE三立：LIVE三立
 电影频道,#genre#
 CHC家庭影院：CHC家庭影院#CHC家庭影院HD#CHC家庭影院高清#CHC家庭电影高清#CHC 家庭影院#CHC家庭影视#家庭影视
 CHC动作电影：CHC动作电影#CHC动作电影HD#CHC动作电影高清#CHC动作影院高清#CHC高清影院高清#动作电影#影视剧场-2#CHC 动作电影
-CHC影迷电影：CHC影迷电影#CHC高清电影#影迷电影#CHC高清#影视剧场-1#CHC高清电影高清#高清电影#CHC 高清电影#高清影院
+CHC影迷电影：CHC影迷电影#CHC高清电影#影迷电影#CHC高清#影视剧场-1#CHC高清电影高清#高清电影#CHC 高清电影#高清影院#CHC电影
 爱情喜剧：爱情喜剧#NewTV爱情喜剧#NEWTV爱情喜剧
 超级电影：超级电影#超级电影HD#超级电影高清#NewTV超级电影
 超级体育：超级体育#超级O体育INF#超级体育HD#超级体育高清#超级O体育INFHD#超级O体育INF高清#NewTV超级体育#NEWTV超级体育
