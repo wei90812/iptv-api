@@ -8,3 +8,4 @@ https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 https://raw.githubusercontent.com/kimwang1978/collect-txt/main/bbxx365.txt
 https://raw.githubusercontent.com/kakaxi-1/zubo/main/itvlist.txt
 https://raw.githubusercontent.com/kakaxi-1/IPTV/main/iptv.txt
+https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.txt
