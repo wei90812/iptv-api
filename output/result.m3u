@@ -1617,8 +1617,6 @@ http://39.165.39.49:85/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.11.239.36:808/hls/35/index.m3u8
 #EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/CCTV4K.png" group-title="央视频道",CCTV4K
 http://104.152.209.49:8181/720p/cctv4k.m3u8
-#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/CCTV4K.png" group-title="央视频道",CCTV4K
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=cctv4k
 #EXTINF:-1 tvg-name="CETV1" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/CETV1.png" group-title="央视频道",CETV1
 http://fcasad.x3322.net:9901/tsfile/live/1077_1.m3u8?key=txiptv&amp;playlive=1&amp;authid=0
 #EXTINF:-1 tvg-name="CETV1" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/CETV1.png" group-title="央视频道",CETV1
@@ -1773,8 +1771,6 @@ http://183.11.239.36:808/hls/97/index.m3u8
 http://47.97.252.137:8088/daili/ysjp.m3u8?line=0
 #EXTINF:-1 tvg-name="卫生健康" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/卫生健康.png" group-title="央视频道",卫生健康
 http://47.97.252.137:8088/daili/wsjk.m3u8?line=0
-#EXTINF:-1 tvg-name="电视指南" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/电视指南.png" group-title="央视频道",电视指南
-http://206.187.210.30/sf/yt.php?l=0&type=play&id=dszn
 #EXTINF:-1 tvg-name="电视指南" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/电视指南.png" group-title="央视频道",电视指南
 http://47.97.252.137:8088/daili/dszn.m3u8?line=0
 #EXTINF:-1 tvg-name="电视指南" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/电视指南.png" group-title="央视频道",电视指南
