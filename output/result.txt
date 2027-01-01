@@ -65,6 +65,7 @@ CCTV1,http://sdray.gicp.net:8822/rtp/239.16.20.1:10010
 CCTV1,http://server.juzhijian.com:8822/rtp/239.16.20.1:10010
 CCTV1,http://zhangkx717.cn:9999/rtp/239.254.96.96:8550
 CCTV1,http://www.rongrong.me:14022/rtp/233.18.204.52:5140
+CCTV1,http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv
 CCTV2,http://110.72.59.168:8181/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2,http://110.72.78.200:8181/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV2,http://183.7.19.202:8081/hls/2/index.m3u8
@@ -131,6 +132,7 @@ CCTV2,http://sdray.gicp.net:8822/rtp/239.16.20.2:10020
 CCTV2,http://server.juzhijian.com:8822/rtp/239.16.20.2:10020
 CCTV2,http://zhangkx717.cn:9999/rtp/239.69.1.102:10250
 CCTV2,http://www.rongrong.me:14022/rtp/233.18.204.68:5140
+CCTV2,http://0000505.xyz:8888/rtp/239.76.253.152:9000
 CCTV3,http://183.7.19.202:8081/hls/3/index.m3u8
 CCTV3,http://171.116.255.94:9003/hls/3/index.m3u8
 CCTV3,http://171.116.255.93:9003/hls/3/index.m3u8
@@ -191,6 +193,11 @@ CCTV3,http://esxi.juzhijian.com:8822/rtp/239.16.20.3:10030
 CCTV3,http://sdray.gicp.net:8822/rtp/239.16.20.3:10030
 CCTV3,http://zhangkx717.cn:9999/rtp/239.69.1.122:10370
 CCTV3,http://www.rongrong.me:14022/rtp/233.18.204.69:5140
+CCTV3,http://104.152.209.49:8181/720p/cctv3.m3u8
+CCTV3,http://0000505.xyz:8888/rtp/239.76.253.153:9000
+CCTV3,http://0000505.xyz:8888/rtp/239.76.246.153:1234
+CCTV3,http://server.juzhijian.com:8822/rtp/239.16.20.3:10030
+CCTV3,http://gmxw.7766.org:808/hls/91/index.m3u8
 CCTV4,http://183.7.19.202:8081/hls/4/index.m3u8
 CCTV4,http://171.116.255.94:9003/hls/4/index.m3u8
 CCTV4,http://171.116.255.93:9003/hls/4/index.m3u8
@@ -233,6 +240,14 @@ CCTV4,http://server.juzhijian.com:8822/rtp/239.16.20.4:10040
 CCTV4,http://zhangkx717.cn:9999/rtp/239.69.1.138:10466
 CCTV4,http://104.152.209.49:8181/720p/cctv4.m3u8
 CCTV4,http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub
+CCTV4,http://222.223.41.27:8888/hls/4/index.m3u8
+CCTV4,http://183.129.255.66:8480/hls/4/index.m3u8
+CCTV4,http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4,http://0000505.xyz:8888/rtp/239.76.245.195:1234
+CCTV4,http://0000505.xyz:8888/rtp/239.76.246.154:1234
+CCTV4,http://sdray.gicp.net:8822/rtp/239.16.20.4:10040
+CCTV4,http://27.129.145.110:4433/hls/4/index.m3u8
+CCTV4,http://183.11.239.36:808/hls/67/index.m3u8
 CCTV5,http://171.116.255.94:9003/hls/5/index.m3u8
 CCTV5,http://171.116.255.93:9003/hls/5/index.m3u8
 CCTV5,http://171.116.255.135:9003/hls/5/index.m3u8
@@ -276,6 +291,8 @@ CCTV5,http://119.62.24.75:50085/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&au
 CCTV5,http://39.165.39.49:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5,http://104.152.209.49:8181/720p/cctv5p.m3u8
 CCTV5,http://175.24.134.198:1234/641886683
+CCTV5,http://222.223.41.27:8888/hls/5/index.m3u8
+CCTV5,http://58.54.146.106:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV5+,http://171.116.255.94:9003/hls/6/index.m3u8
 CCTV5+,http://171.116.255.93:9003/hls/6/index.m3u8
 CCTV5+,http://171.116.255.135:9003/hls/6/index.m3u8
@@ -349,6 +366,9 @@ CCTV6,http://sdray.gicp.net:8822/rtp/239.16.20.6:10060
 CCTV6,http://zhangkx717.cn:9999/rtp/239.69.1.124:10382
 CCTV6,http://www.rongrong.me:14022/rtp/233.18.204.72:5140
 CCTV6,http://104.152.209.49:8181/720p/cctv6.m3u8
+CCTV6,http://183.129.255.66:8480/hls/7/index.m3u8
+CCTV6,http://0000505.xyz:8888/rtp/239.76.246.156:1234
+CCTV6,http://server.juzhijian.com:8822/rtp/239.16.20.6:10060
 CCTV7,http://171.116.255.94:9003/hls/8/index.m3u8
 CCTV7,http://171.116.255.93:9003/hls/8/index.m3u8
 CCTV7,http://171.116.255.135:9003/hls/8/index.m3u8
@@ -384,6 +404,8 @@ CCTV7,http://119.62.24.75:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&au
 CCTV7,http://39.165.39.49:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7,http://123.182.247.236:8092/hls/7/index.m3u8
 CCTV7,http://www.rongrong.me:14022/rtp/233.18.204.73:5140
+CCTV7,http://0000505.xyz:8888/rtp/239.76.246.157:1234
+CCTV7,http://27.129.145.110:4433/hls/7/index.m3u8
 CCTV8,http://171.116.255.94:9003/hls/9/index.m3u8
 CCTV8,http://171.116.255.93:9003/hls/9/index.m3u8
 CCTV8,http://171.116.255.135:9003/hls/9/index.m3u8
@@ -436,6 +458,17 @@ CCTV8,http://0000505.xyz:8888/rtp/239.76.253.158:9000
 CCTV8,http://zhangkx717.cn:9999/rtp/239.69.1.125:10388
 CCTV8,http://www.rongrong.me:14022/rtp/233.18.204.74:5140
 CCTV8,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
+CCTV8,http://120.40.39.246:352/newlive/live/hls/9/live.m3u8
+CCTV8,http://222.223.41.27:8888/hls/8/index.m3u8
+CCTV8,http://121.57.88.206:898/hls/8/index.m3u8
+CCTV8,http://118.193.115.2:9901/tsfile/live/0008_1.m3u8?key=txiptv
+CCTV8,http://183.129.255.66:8480/hls/9/index.m3u8
+CCTV8,http://0000505.xyz:8888/rtp/239.76.246.158:1234
+CCTV8,http://sdray.gicp.net:8822/rtp/239.16.20.8:10080
+CCTV8,http://server.juzhijian.com:8822/rtp/239.16.20.8:10080
+CCTV8,http://27.129.145.110:4433/hls/8/index.m3u8
+CCTV8,http://gmxw.7766.org:808/hls/96/index.m3u8
+CCTV8,http://183.11.239.36:808/hls/96/index.m3u8
 CCTV9,http://171.116.255.94:9003/hls/10/index.m3u8
 CCTV9,http://171.116.255.93:9003/hls/10/index.m3u8
 CCTV9,http://171.116.255.135:9003/hls/10/index.m3u8
@@ -472,6 +505,9 @@ CCTV9,http://119.62.24.75:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&au
 CCTV9,http://39.165.39.49:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV9,http://123.182.247.236:8092/hls/9/index.m3u8
 CCTV9,http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub
+CCTV9,http://118.122.144.115:8888/newlive/live/hls/10/live.m3u8
+CCTV9,http://58.54.146.106:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9,http://120.40.39.246:352/newlive/live/hls/10/live.m3u8
 CCTV10,http://171.116.255.94:9003/hls/11/index.m3u8
 CCTV10,http://171.116.255.93:9003/hls/11/index.m3u8
 CCTV10,http://171.116.255.135:9003/hls/11/index.m3u8
@@ -610,6 +646,7 @@ CCTV13,http://119.62.24.75:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&a
 CCTV13,http://39.165.39.49:85/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13,http://123.182.247.236:8092/hls/13/index.m3u8
 CCTV13,http://38.75.136.137:98/gslb/dsdqpub/cctv13hd.m3u8?auth=testpub
+CCTV13,http://cfss.cc/cdn/dy/cctv.com.flv
 CCTV14,http://171.116.255.94:9003/hls/15/index.m3u8
 CCTV14,http://171.116.255.93:9003/hls/15/index.m3u8
 CCTV14,http://171.116.255.135:9003/hls/15/index.m3u8
@@ -745,6 +782,7 @@ CGTN俄语,http://119.62.24.75:50085/tsfile/live/0017_2.m3u8?key=txiptv&playlive
 怀旧剧场,http://111.61.236.247:9081/hls/67/index.m3u8
 怀旧剧场,http://117.8.142.28:8834/rtp/225.1.2.173:5002
 怀旧剧场,http://60.4.28.38:8077/rtp/239.253.93.252:6430
+怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
 女性时尚,http://183.11.239.36:808/hls/12/index.m3u8
 女性时尚,http://dassby.qqff.top:99/live/女性时尚/index.m3u8
 女性时尚,http://111.61.236.247:9081/hls/59/index.m3u8
