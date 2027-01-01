@@ -34,8 +34,8 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 荆门新闻综合,https://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 荆门新闻综合,http://stream.jmtv.com.cn/xwzh/sd/live.m3u8
 麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
-十堰经济旅游,https://p8.vzan.com/slowlive/701367497774448672/live.m3u8?zbid=351104&amp;tpid=1550600621
-十堰新闻综合,https://p8.vzan.com/slowlive/687885422202942639/live.m3u8?zbid=351104&amp;tpid=622879110
+十堰新闻综合,https://p8.vzan.com/slowlive/107436374931822089/live.m3u8?zbid=351104
+十堰经济旅游,https://p8.vzan.com/slowlive/984657316521891422/live.m3u8?zbid=351104
 咸宁综合,webview://https://app.cjyun.org/video/player/index?vid=91&sid=10140&autoStart=1&type=stream
 广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广州新闻,https://tencentplaybusiness.gztv.com/live/xinwen.m3u8
