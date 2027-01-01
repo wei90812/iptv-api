@@ -25,8 +25,7 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 武汉教育,https://act-pull.whjyapp.com/live/media70c1bb4720fa939469b2dcc413f8bb55.m3u8?txSecret=10236fe3ac3932b96085c6d55fc993e0&txTime=6A79BCB0
 武汉综合,https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
-赤壁综合,https://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90d01dc5111710ab4196d08997323917
-赤壁综合,https://app.cjyun.org.cn/video/player/index?video=https://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90d01dc5111710ab4196d08997323917&thumb=https://chibi-live21.cjyun.org/10138/thumb.jpg&sid=10138&autoStart=0&customid=315&id=0&access_type=0
+赤壁综合,https://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1830268799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-95b0ac7492bfd7eee849eb44066e30f5
 崇阳综合,http://61.184.176.248:10500/live/live.m3u8
 恩施新闻,https://46240-live.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3328907803-0-0-321fd94de673ddac51716682fcb59297&extra_key=otZkd8cRloD44exAcfs76VOKG0XxTIC_6EDN2NNyydxkHXO7SomobKCJ5pmP3ccWbAiKKFTBhCrxNiU592hEpO7_524eRtN2aE93uigIzbz68_WjbTJH9RM4h_VYBFPtQVk6Kfup5BnPHGpZjWXVBr2fq_1u-rkYE98yQjb2gqU
 荆门科技文旅,https://stream.jmtv.com.cn/ggsh/playlist.m3u8?_upt=15a55b3d1758370112
