@@ -36,7 +36,7 @@ CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LST
 麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
 十堰新闻综合,https://p8.vzan.com/slowlive/107436374931822089/live.m3u8?zbid=351104
 十堰经济旅游,https://p8.vzan.com/slowlive/984657316521891422/live.m3u8?zbid=351104
-咸宁综合,webview://https://app.cjyun.org/video/player/index?vid=91&sid=10140&autoStart=1&type=stream
+咸宁综合,https://xianning-live21.cjyun.org/10140/s10140-XNTV-1.m3u8?auth_key=1830268799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-6a527433d5e687c08f9bed2011c8cb8b
 广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广州新闻,https://tencentplaybusiness.gztv.com/live/xinwen.m3u8
 广州新闻,https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487
