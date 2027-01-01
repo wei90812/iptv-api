@@ -4095,6 +4095,8 @@ http://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=894cfb3bf400
 http://183.94.146.79:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="武汉科技生活" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/武汉科技生活.png" group-title="地方频道",武汉科技生活
 http://183.94.146.79:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="赤壁综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/赤壁综合.png" group-title="地方频道",赤壁综合
+https://chibi-live21.cjyun.org/10138/s10138-CBTV1.m3u8?auth_key=1830268799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-95b0ac7492bfd7eee849eb44066e30f5
 #EXTINF:-1 tvg-name="崇阳综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/崇阳综合.png" group-title="地方频道",崇阳综合
 http://61.184.176.248:10500/live/live.m3u8
 #EXTINF:-1 tvg-name="恩施新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/恩施新闻.png" group-title="地方频道",恩施新闻
@@ -4119,6 +4121,340 @@ https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-name="麻城综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/麻城综合.png" group-title="地方频道",麻城综合
 https://video.yscxy.cn:8888/mctv1.m3u8
+#EXTINF:-1 tvg-name="十堰经济旅游" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/十堰经济旅游.png" group-title="地方频道",十堰经济旅游
+https://p8.vzan.com/slowlive/984657316521891422/live.m3u8?zbid=351104
+#EXTINF:-1 tvg-name="十堰新闻综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/十堰新闻综合.png" group-title="地方频道",十堰新闻综合
+https://p8.vzan.com/slowlive/107436374931822089/live.m3u8?zbid=351104
+#EXTINF:-1 tvg-name="咸宁综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/咸宁综合.png" group-title="地方频道",咸宁综合
+https://xianning-live21.cjyun.org/10140/s10140-XNTV-1.m3u8?auth_key=1830268799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-6a527433d5e687c08f9bed2011c8cb8b
+#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南爱晚.png" group-title="地方频道",湖南爱晚
+http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南爱晚.png" group-title="地方频道",湖南爱晚
+http://38.75.136.137:98/gslb/dsdqpub/hngg.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电视剧.png" group-title="地方频道",湖南电视剧
+http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电视剧.png" group-title="地方频道",湖南电视剧
+http://175.155.106.72:89/live1/live1.m3u8?zsicd 72.会东新闻
+#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电影.png" group-title="地方频道",湖南电影
+http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电影.png" group-title="地方频道",湖南电影
+http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="湖南都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南都市.png" group-title="地方频道",湖南都市
+http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="湖南都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南都市.png" group-title="地方频道",湖南都市
+http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南教育.png" group-title="地方频道",湖南教育
+http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南教育.png" group-title="地方频道",湖南教育
+http://110.53.235.13:19901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
+http://38.75.136.137:98/gslb/dsdqpub/hnjs.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
+http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
+http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
+http://124.228.160.201:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
+https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
+#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南娱乐.png" group-title="地方频道",湖南娱乐
+http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
+http://101.18.29.153:808/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
+http://fcasad.x3322.net:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
+http://180.173.74.68:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
+http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
+http://183.11.239.36:808/hls/171/index.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://171.12.189.129:808/hls/60/index.m3u8
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://171.39.155.228:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://113.241.163.70:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://180.173.74.68:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://183.62.8.58:50085/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://139.213.240.6:4203/rtp/239.0.2.251:5670
+#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
+http://27.223.9.202:4001/rtp/239.253.254.117:8000
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/快乐垂钓.png" group-title="地方频道",快乐垂钓
+http://180.173.74.68:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/快乐垂钓.png" group-title="地方频道",快乐垂钓
+http://39.165.39.49:85/tsfile/live/1115_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
+http://fcasad.x3322.net:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
+http://121.9.14.195:50085/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
+http://xhyx.gz.cn:1698/hls/63/index.m3u8
+#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
+http://112.92.129.96:9898/hls/4/index.m3u8
+#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
+http://tv.8610000.cn:555/gdtv/gdtv.php?id=45
+#EXTINF:-1 tvg-name="广东经济科教" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东经济科教.png" group-title="地方频道",广东经济科教
+http://fcasad.x3322.net:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东经济科教" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东经济科教.png" group-title="地方频道",广东经济科教
+http://121.9.14.195:50085/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/大湾区卫视.png" group-title="地方频道",大湾区卫视
+http://121.9.14.195:50085/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/大湾区卫视.png" group-title="地方频道",大湾区卫视
+http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/大湾区卫视.png" group-title="地方频道",大湾区卫视
+http://110.40.170.5:8890/diai/live_iptv.php?id=25&token=sfjfd78tfk
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
+http://fcasad.x3322.net:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
+http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
+http://183.62.8.58:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
+http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhgilb5daEuiuLkf_B5TbO94
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
+http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://fcasad.x3322.net:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhpopnfbV5JtZx5O7r3AG1K0
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://173.208.234.146/live/gdgg.m3u8
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://xhyx.gz.cn:1698/hls/62/index.m3u8
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://112.92.129.96:9898/hls/3/index.m3u8
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://120.238.94.82:9901/tsfile/live/1011_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://tv.8610000.cn:555/gdtv/gdtv.php?id=48
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://173.208.212.130:8181/720p/gdgg.m3u8
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://14.157.24.38:2345/rtp/239.77.0.225:5146
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://yanshifen.top:8889/rtp/239.77.0.225:5146
+#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
+http://125.89.163.44:8888/udp/239.77.0.225:5146
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://113.64.147.157:8081/hls/1/index.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://113.64.147.140:8089/hls/1/index.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://113.64.147.76:8081/hls/1/index.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://fcasad.x3322.net:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://121.9.14.195:50085/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://218.13.170.98:9901/tsfile/live/0019_1.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://112.92.129.96:9898/hls/5/index.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
+http://xhyx.gz.cn:1698/hls/4/index.m3u8
+#EXTINF:-1 tvg-name="广东影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东影视.png" group-title="地方频道",广东影视
+http://fcasad.x3322.net:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东影视.png" group-title="地方频道",广东影视
+http://121.9.14.195:50085/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/嘉佳卡通.png" group-title="地方频道",嘉佳卡通
+http://183.11.239.36:808/hls/8/index.m3u8
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/嘉佳卡通.png" group-title="地方频道",嘉佳卡通
+http://110.40.170.5:8890/diai/live_iptv.php?id=67&token=sfjfd78tfk
+#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/嘉佳卡通.png" group-title="地方频道",嘉佳卡通
+http://125.89.163.44:8888/udp/239.77.0.179:5146
+#EXTINF:-1 tvg-name="广东少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东少儿.png" group-title="地方频道",广东少儿
+http://fcasad.x3322.net:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广州竞赛" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州竞赛.png" group-title="地方频道",广州竞赛
+http://125.89.163.44:8888/udp/239.253.43.75:5146
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplaybusiness.gztv.com/live/xinwen.m3u8
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=f80e5b7654c57c7571a314d94befe320&txTime=19019c051d5
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplaygsm.gztv.com/live/xinwen.m3u8?txTime=6594e9c2&txSecret=c5a1adcdef8653b7d9c228d3905b414f
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplaygsm.gztv.com/live/xinwen.m3u8?txTime=659a511e&txSecret=1a5bbbb41bc728d271c8b99e5482f8e7
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=0901a0ee80ee6b60f0731399e0de6c5d&txTime=191825f0639
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=4c09e8c2d093bcb692e036ae54ff87c7&txTime=1903e37cd8a
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhm_qccTshztmXsHHEMpwKsI
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://156.238.224.70:1905/gztv-3002
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://xhyx.gz.cn:1698/hls/6/index.m3u8
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://8.138.7.223/so/tool/live/20261104224246_00001.m3u8
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://yanshifen.top:8889/rtp/239.253.43.72:5146
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://125.89.163.44:8888/udp/239.253.43.72:5146
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+http://45.192.97.170:8880/play/6381.m3u8
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
+#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
+https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=5d7708684007fcea395caff98369084c&txTime=19019c37743
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=6594e9b7&txSecret=adb23b34fb694750ac8b8ff14a21a424
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=659a5111&txSecret=36b95cb955327d8262812e0e4f772aa5
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9e5008d4b91944fa76a957a93ae54870&txTime=1903e5f1cfd
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9dd8bdb55106c41c87ad50d630b092dd&txTime=18d151ac310
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=18398d13f0baf6bcc29c490266d38d0b&txTime=18dff22cf4d
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=8554699d06aed3f21425480824c75408&txTime=19095f3cb9c
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=82c6bfd1d14bdd5cefbeb40aae404dd5&txTime=194d0c43cd6
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e4115b603801e53725e7debad2d4f5da&txTime=18dcb681fec
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhrb_hC2MU-qhzV21_xAGgsw
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+http://156.238.224.70:1905/gztv-3001
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=48f6c06c32931ed1c2376b21ce91640c&txTime=18d1f31b604
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=a484293b0e6036fb053179bdffaf7127&txTime=18e0d9e3c22
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=1b3fcaebe0459e7ca2876c2d5493cfac&txTime=18d047b699e
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=870cb528156f761b62bf8b8a7eec176a&txTime=18f4b58d76a
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+http://r.jdshipin.com/iR6Gq
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=ae488fe9d79a8f3de023521ce7ce0766&txTime=18f2ea2cacf
+#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
+http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
+#EXTINF:-1 tvg-name="广州影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州影视.png" group-title="地方频道",广州影视
+http://xhyx.gz.cn:1698/hls/93/index.m3u8
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=59b2d3f371597c07d47815034a0e6e78&txTime=19019c65629
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=c82f82d7a6beda92b2b1ce93753dcacb&txTime=18e4a381d46
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=627498b93bc6f5d6e2460d0823bf81a3&txTime=18e6df74fc2
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=7a9302751803950aa7bee6994f477b11&txTime=19182c0a3f6
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplaygsm.gztv.com/live/nanguodushi.m3u8?txTime=659a5130&txSecret=79b02fdfa77e39b5f5b86cd4bb848a0e
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplaygsm.gztv.com/live/nanguodushi.m3u8?txTime=6594e9d5&txSecret=e783742d1233ae402ec4566b8537ca17
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=cb146186851d06b9aff7d4e432254ae8&txTime=18d1522cb7e
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=c8f8cdb566361489c7ecc33c19745c5a&txTime=18d048f5667
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=ef020873e512e364b6fff2293799cda7&txTime=18db7262ee8
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=97b6afb13ea8ad993056a9bb796d59d4&txTime=18d1f31b605
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
+http://r.jdshipin.com/nWaZO
+#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳少儿.png" group-title="地方频道",深圳少儿
+http://8.138.7.223/so/tool/live/20261205082215_00006.m3u8
+#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳少儿.png" group-title="地方频道",深圳少儿
+http://183.11.239.36:808/hls/157/index.m3u8
+#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳少儿.png" group-title="地方频道",深圳少儿
+http://125.89.163.44:8888/udp/239.77.1.244:5146
+#EXTINF:-1 tvg-name="深圳电视剧" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳电视剧.png" group-title="地方频道",深圳电视剧
+http://183.11.239.36:808/hls/141/index.m3u8
+#EXTINF:-1 tvg-name="汕头综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕头综合.png" group-title="地方频道",汕头综合
+http://yanshifen.top:8889/rtp/239.253.43.45:5146
+#EXTINF:-1 tvg-name="汕头综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕头综合.png" group-title="地方频道",汕头综合
+http://xhyx.gz.cn:1698/hls/59/index.m3u8
+#EXTINF:-1 tvg-name="汕头经济" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕头经济.png" group-title="地方频道",汕头经济
+http://yanshifen.top:8889/rtp/239.253.43.46:5146
+#EXTINF:-1 tvg-name="佛山综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/佛山综合.png" group-title="地方频道",佛山综合
+http://yanshifen.top:8889/rtp/239.253.43.57:5146
+#EXTINF:-1 tvg-name="佛山公共" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/佛山公共.png" group-title="地方频道",佛山公共
+http://yanshifen.top:8889/rtp/239.253.43.53:5146
+#EXTINF:-1 tvg-name="佛山公共" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/佛山公共.png" group-title="地方频道",佛山公共
+http://125.89.163.44:8888/udp/239.253.43.53:5146
+#EXTINF:-1 tvg-name="河源综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/河源综合.png" group-title="地方频道",河源综合
+http://yanshifen.top:8889/rtp/239.253.43.213:5146
+#EXTINF:-1 tvg-name="梅县综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/梅县综合.png" group-title="地方频道",梅县综合
+http://fcasad.x3322.net:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="汕尾综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕尾综合.png" group-title="地方频道",汕尾综合
+http://yanshifen.top:8889/rtp/239.77.0.25:5146
+#EXTINF:-1 tvg-name="汕尾综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕尾综合.png" group-title="地方频道",汕尾综合
+https://iswtv.swrtv.com/live/xwzhpd.m3u8
+#EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕尾文化生活.png" group-title="地方频道",汕尾文化生活
+http://xhyx.gz.cn:1698/hls/61/index.m3u8
+#EXTINF:-1 tvg-name="东莞综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/东莞综合.png" group-title="地方频道",东莞综合
+https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
+#EXTINF:-1 tvg-name="江门综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/江门综合.png" group-title="地方频道",江门综合
+http://yanshifen.top:8889/rtp/239.77.0.201:5146
+#EXTINF:-1 tvg-name="江门综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/江门综合.png" group-title="地方频道",江门综合
+http://125.89.163.44:8888/udp/239.77.0.201:5146
+#EXTINF:-1 tvg-name="茂名综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/茂名综合.png" group-title="地方频道",茂名综合
+http://yanshifen.top:8889/rtp/239.77.0.206:5146
+#EXTINF:-1 tvg-name="云浮综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/云浮综合.png" group-title="地方频道",云浮综合
+http://yanshifen.top:8889/rtp/239.77.0.253:5146
+#EXTINF:-1 tvg-name="云浮综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/云浮综合.png" group-title="地方频道",云浮综合
+http://125.89.163.44:8888/udp/239.77.0.253:5146
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/北京财经.png" group-title="地方频道",北京财经
 http://111.196.133.116:20000/rtp/239.3.1.116:8000
 #EXTINF:-1 tvg-name="北京财经" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/北京财经.png" group-title="地方频道",北京财经
@@ -4977,334 +5313,6 @@ http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96
 http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend
 #EXTINF:-1 tvg-name="永城综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/永城综合.png" group-title="地方频道",永城综合
 http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
-#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南爱晚.png" group-title="地方频道",湖南爱晚
-http://218.77.84.102:85/tsfile/live/150/2006_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="湖南爱晚" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南爱晚.png" group-title="地方频道",湖南爱晚
-http://38.75.136.137:98/gslb/dsdqpub/hngg.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电视剧.png" group-title="地方频道",湖南电视剧
-http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="湖南电视剧" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电视剧.png" group-title="地方频道",湖南电视剧
-http://175.155.106.72:89/live1/live1.m3u8?zsicd 72.会东新闻
-#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电影.png" group-title="地方频道",湖南电影
-http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南电影" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南电影.png" group-title="地方频道",湖南电影
-http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="湖南都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南都市.png" group-title="地方频道",湖南都市
-http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="湖南都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南都市.png" group-title="地方频道",湖南都市
-http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南教育.png" group-title="地方频道",湖南教育
-http://218.77.84.102:85/tsfile/live/156/2011_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="湖南教育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南教育.png" group-title="地方频道",湖南教育
-http://110.53.235.13:19901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
-http://38.75.136.137:98/gslb/dsdqpub/hnjs.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
-http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
-http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
-http://124.228.160.201:9901/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖南经视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南经视.png" group-title="地方频道",湖南经视
-https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
-#EXTINF:-1 tvg-name="湖南娱乐" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/湖南娱乐.png" group-title="地方频道",湖南娱乐
-http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
-http://101.18.29.153:808/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
-http://fcasad.x3322.net:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
-http://180.173.74.68:85/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
-http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰纪实.png" group-title="地方频道",金鹰纪实
-http://183.11.239.36:808/hls/171/index.m3u8
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://171.12.189.129:808/hls/60/index.m3u8
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://171.39.155.228:85/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://113.241.163.70:85/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://180.173.74.68:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://183.62.8.58:50085/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://39.165.39.49:85/tsfile/live/1156_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://139.213.240.6:4203/rtp/239.0.2.251:5670
-#EXTINF:-1 tvg-name="金鹰卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/金鹰卡通.png" group-title="地方频道",金鹰卡通
-http://27.223.9.202:4001/rtp/239.253.254.117:8000
-#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/快乐垂钓.png" group-title="地方频道",快乐垂钓
-http://180.173.74.68:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="快乐垂钓" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/快乐垂钓.png" group-title="地方频道",快乐垂钓
-http://39.165.39.49:85/tsfile/live/1115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
-http://fcasad.x3322.net:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
-http://121.9.14.195:50085/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
-http://xhyx.gz.cn:1698/hls/63/index.m3u8
-#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
-http://112.92.129.96:9898/hls/4/index.m3u8
-#EXTINF:-1 tvg-name="广东新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东新闻.png" group-title="地方频道",广东新闻
-http://tv.8610000.cn:555/gdtv/gdtv.php?id=45
-#EXTINF:-1 tvg-name="广东经济科教" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东经济科教.png" group-title="地方频道",广东经济科教
-http://fcasad.x3322.net:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东经济科教" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东经济科教.png" group-title="地方频道",广东经济科教
-http://121.9.14.195:50085/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/大湾区卫视.png" group-title="地方频道",大湾区卫视
-http://121.9.14.195:50085/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/大湾区卫视.png" group-title="地方频道",大湾区卫视
-http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="大湾区卫视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/大湾区卫视.png" group-title="地方频道",大湾区卫视
-http://110.40.170.5:8890/diai/live_iptv.php?id=25&token=sfjfd78tfk
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
-http://fcasad.x3322.net:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
-http://121.9.14.195:50085/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
-http://183.62.8.58:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhgilb5daEuiuLkf_B5TbO94
-#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东珠江.png" group-title="地方频道",广东珠江
-http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://fcasad.x3322.net:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhpopnfbV5JtZx5O7r3AG1K0
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://173.208.234.146/live/gdgg.m3u8
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://xhyx.gz.cn:1698/hls/62/index.m3u8
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://112.92.129.96:9898/hls/3/index.m3u8
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://120.238.94.82:9901/tsfile/live/1011_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://tv.8610000.cn:555/gdtv/gdtv.php?id=48
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://173.208.212.130:8181/720p/gdgg.m3u8
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://14.157.24.38:2345/rtp/239.77.0.225:5146
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://yanshifen.top:8889/rtp/239.77.0.225:5146
-#EXTINF:-1 tvg-name="广东民生" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东民生.png" group-title="地方频道",广东民生
-http://125.89.163.44:8888/udp/239.77.0.225:5146
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://113.64.147.157:8081/hls/1/index.m3u8
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://113.64.147.140:8089/hls/1/index.m3u8
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://113.64.147.76:8081/hls/1/index.m3u8
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://fcasad.x3322.net:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://61.143.43.2:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://121.9.14.195:50085/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://218.13.170.98:9901/tsfile/live/0019_1.m3u8
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://112.92.129.96:9898/hls/5/index.m3u8
-#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东体育.png" group-title="地方频道",广东体育
-http://xhyx.gz.cn:1698/hls/4/index.m3u8
-#EXTINF:-1 tvg-name="广东影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东影视.png" group-title="地方频道",广东影视
-http://fcasad.x3322.net:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广东影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东影视.png" group-title="地方频道",广东影视
-http://121.9.14.195:50085/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/嘉佳卡通.png" group-title="地方频道",嘉佳卡通
-http://183.11.239.36:808/hls/8/index.m3u8
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/嘉佳卡通.png" group-title="地方频道",嘉佳卡通
-http://110.40.170.5:8890/diai/live_iptv.php?id=67&token=sfjfd78tfk
-#EXTINF:-1 tvg-name="嘉佳卡通" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/嘉佳卡通.png" group-title="地方频道",嘉佳卡通
-http://125.89.163.44:8888/udp/239.77.0.179:5146
-#EXTINF:-1 tvg-name="广东少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广东少儿.png" group-title="地方频道",广东少儿
-http://fcasad.x3322.net:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="广州竞赛" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州竞赛.png" group-title="地方频道",广州竞赛
-http://125.89.163.44:8888/udp/239.253.43.75:5146
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplaybusiness.gztv.com/live/xinwen.m3u8
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=6f73647cae387d01a3c2132074132a83&txTime=18d00acf487
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=f80e5b7654c57c7571a314d94befe320&txTime=19019c051d5
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplaygsm.gztv.com/live/xinwen.m3u8?txTime=6594e9c2&txSecret=c5a1adcdef8653b7d9c228d3905b414f
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplaygsm.gztv.com/live/xinwen.m3u8?txTime=659a511e&txSecret=1a5bbbb41bc728d271c8b99e5482f8e7
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=0901a0ee80ee6b60f0731399e0de6c5d&txTime=191825f0639
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=4c09e8c2d093bcb692e036ae54ff87c7&txTime=1903e37cd8a
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhm_qccTshztmXsHHEMpwKsI
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://156.238.224.70:1905/gztv-3002
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://xhyx.gz.cn:1698/hls/6/index.m3u8
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://8.138.7.223/so/tool/live/20261104224246_00001.m3u8
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d217bd6cf85c93e3b47b96504cd2dc1c&txTime=18e6ff29019
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://yanshifen.top:8889/rtp/239.253.43.72:5146
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://125.89.163.44:8888/udp/239.253.43.72:5146
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-http://45.192.97.170:8880/play/6381.m3u8
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
-#EXTINF:-1 tvg-name="广州新闻" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州新闻.png" group-title="地方频道",广州新闻
-https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=65797c44&amp%3BtxSecret=7e4590b2320037d7ce49ce9eac2dd6c0
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=5d7708684007fcea395caff98369084c&txTime=19019c37743
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=6594e9b7&txSecret=adb23b34fb694750ac8b8ff14a21a424
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplaygsm.gztv.com/live/zonghes.m3u8?txTime=659a5111&txSecret=36b95cb955327d8262812e0e4f772aa5
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=dce137597806f62ae6fdfc40328a336e&txTime=191b5fc1c86
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9e5008d4b91944fa76a957a93ae54870&txTime=1903e5f1cfd
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=9dd8bdb55106c41c87ad50d630b092dd&txTime=18d151ac310
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=18398d13f0baf6bcc29c490266d38d0b&txTime=18dff22cf4d
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=8554699d06aed3f21425480824c75408&txTime=19095f3cb9c
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e381ab098841a0badbf7e11f24143cf7&txTime=18e6ff43701
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=82c6bfd1d14bdd5cefbeb40aae404dd5&txTime=194d0c43cd6
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=e4115b603801e53725e7debad2d4f5da&txTime=18dcb681fec
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhrb_hC2MU-qhzV21_xAGgsw
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-http://156.238.224.70:1905/gztv-3001
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=48f6c06c32931ed1c2376b21ce91640c&txTime=18d1f31b604
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=a484293b0e6036fb053179bdffaf7127&txTime=18e0d9e3c22
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=1b3fcaebe0459e7ca2876c2d5493cfac&txTime=18d047b699e
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=870cb528156f761b62bf8b8a7eec176a&txTime=18f4b58d76a
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-http://r.jdshipin.com/iR6Gq
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=ae488fe9d79a8f3de023521ce7ce0766&txTime=18f2ea2cacf
-#EXTINF:-1 tvg-name="广州综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州综合.png" group-title="地方频道",广州综合
-http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
-#EXTINF:-1 tvg-name="广州影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广州影视.png" group-title="地方频道",广州影视
-http://xhyx.gz.cn:1698/hls/93/index.m3u8
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=59b2d3f371597c07d47815034a0e6e78&txTime=19019c65629
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=c82f82d7a6beda92b2b1ce93753dcacb&txTime=18e4a381d46
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=627498b93bc6f5d6e2460d0823bf81a3&txTime=18e6df74fc2
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=babbcbacdbcf13a3311a264e4dd66b8d&txTime=191b60b41a7
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=7a9302751803950aa7bee6994f477b11&txTime=19182c0a3f6
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplaygsm.gztv.com/live/nanguodushi.m3u8?txTime=659a5130&txSecret=79b02fdfa77e39b5f5b86cd4bb848a0e
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplaygsm.gztv.com/live/nanguodushi.m3u8?txTime=6594e9d5&txSecret=e783742d1233ae402ec4566b8537ca17
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplaybusiness.gztv.com/live/nanguodushi.m3u8
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-http://tencentplaygsm.gztv.com/live/nanguodushi.m3u8
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=cb146186851d06b9aff7d4e432254ae8&txTime=18d1522cb7e
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=c8f8cdb566361489c7ecc33c19745c5a&txTime=18d048f5667
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=ef020873e512e364b6fff2293799cda7&txTime=18db7262ee8
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=97b6afb13ea8ad993056a9bb796d59d4&txTime=18d1f31b605
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
-#EXTINF:-1 tvg-name="南国都市" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/南国都市.png" group-title="地方频道",南国都市
-http://r.jdshipin.com/nWaZO
-#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳少儿.png" group-title="地方频道",深圳少儿
-http://8.138.7.223/so/tool/live/20261205082215_00006.m3u8
-#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳少儿.png" group-title="地方频道",深圳少儿
-http://183.11.239.36:808/hls/157/index.m3u8
-#EXTINF:-1 tvg-name="深圳少儿" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳少儿.png" group-title="地方频道",深圳少儿
-http://125.89.163.44:8888/udp/239.77.1.244:5146
-#EXTINF:-1 tvg-name="深圳电视剧" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/深圳电视剧.png" group-title="地方频道",深圳电视剧
-http://183.11.239.36:808/hls/141/index.m3u8
-#EXTINF:-1 tvg-name="汕头综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕头综合.png" group-title="地方频道",汕头综合
-http://yanshifen.top:8889/rtp/239.253.43.45:5146
-#EXTINF:-1 tvg-name="汕头综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕头综合.png" group-title="地方频道",汕头综合
-http://xhyx.gz.cn:1698/hls/59/index.m3u8
-#EXTINF:-1 tvg-name="汕头经济" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕头经济.png" group-title="地方频道",汕头经济
-http://yanshifen.top:8889/rtp/239.253.43.46:5146
-#EXTINF:-1 tvg-name="佛山综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/佛山综合.png" group-title="地方频道",佛山综合
-http://yanshifen.top:8889/rtp/239.253.43.57:5146
-#EXTINF:-1 tvg-name="佛山公共" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/佛山公共.png" group-title="地方频道",佛山公共
-http://yanshifen.top:8889/rtp/239.253.43.53:5146
-#EXTINF:-1 tvg-name="佛山公共" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/佛山公共.png" group-title="地方频道",佛山公共
-http://125.89.163.44:8888/udp/239.253.43.53:5146
-#EXTINF:-1 tvg-name="河源综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/河源综合.png" group-title="地方频道",河源综合
-http://yanshifen.top:8889/rtp/239.253.43.213:5146
-#EXTINF:-1 tvg-name="梅县综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/梅县综合.png" group-title="地方频道",梅县综合
-http://fcasad.x3322.net:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="汕尾综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕尾综合.png" group-title="地方频道",汕尾综合
-http://yanshifen.top:8889/rtp/239.77.0.25:5146
-#EXTINF:-1 tvg-name="汕尾综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕尾综合.png" group-title="地方频道",汕尾综合
-https://iswtv.swrtv.com/live/xwzhpd.m3u8
-#EXTINF:-1 tvg-name="汕尾文化生活" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/汕尾文化生活.png" group-title="地方频道",汕尾文化生活
-http://xhyx.gz.cn:1698/hls/61/index.m3u8
-#EXTINF:-1 tvg-name="东莞综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/东莞综合.png" group-title="地方频道",东莞综合
-https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
-#EXTINF:-1 tvg-name="江门综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/江门综合.png" group-title="地方频道",江门综合
-http://yanshifen.top:8889/rtp/239.77.0.201:5146
-#EXTINF:-1 tvg-name="江门综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/江门综合.png" group-title="地方频道",江门综合
-http://125.89.163.44:8888/udp/239.77.0.201:5146
-#EXTINF:-1 tvg-name="茂名综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/茂名综合.png" group-title="地方频道",茂名综合
-http://yanshifen.top:8889/rtp/239.77.0.206:5146
-#EXTINF:-1 tvg-name="云浮综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/云浮综合.png" group-title="地方频道",云浮综合
-http://yanshifen.top:8889/rtp/239.77.0.253:5146
-#EXTINF:-1 tvg-name="云浮综合" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/云浮综合.png" group-title="地方频道",云浮综合
-http://125.89.163.44:8888/udp/239.77.0.253:5146
 #EXTINF:-1 tvg-name="广西国际" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广西国际.png" group-title="地方频道",广西国际
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
 #EXTINF:-1 tvg-name="广西影视" tvg-logo="https://v4.gh-proxy.org/https://raw.githubusercontent.com/kakaxi-1/IPTV/main/LOGO/广西影视.png" group-title="地方频道",广西影视
